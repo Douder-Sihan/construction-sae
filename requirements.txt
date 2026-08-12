@@ -1,0 +1,12 @@
+torch
+transformers
+accelerate
+safetensors
+sentencepiece
+numpy
+pandas
+scikit-learn
+scipy
+tqdm
+matplotlib
+seaborn
