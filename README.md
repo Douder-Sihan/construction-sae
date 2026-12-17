@@ -73,3 +73,18 @@ python scripts/discover_features.py \
 The feature discovery table ranks SAE features by positive-vs-control
 selectivity within each construction, using mean difference, Cohen's d,
 activation-rate difference, Welch t-test p-value, and ROC AUC.
+
+## License
+
+This repository uses separate licenses for source code
+and research data:
+
+- **Source code:** Licensed under the MIT License.
+  See [LICENSE](LICENSE).
+- **Dataset and supplementary feature data:** Licensed
+  under the Creative Commons Attribution 4.0 International
+  (CC BY 4.0) license.
+  See [dataset/LICENSE.md](dataset/LICENSE.md).
+
+Third-party models, SAE weights, and software dependencies
+remain subject to their respective licenses.
